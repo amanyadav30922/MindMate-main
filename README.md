@@ -1,89 +1,351 @@
-# MindMate
-## A mental health chat assistant
+# 🧠 AI-Powered Mental Health Awareness & Suicide Prevention Agent
 
-#### Deploy Link : [MindMate](https://mind-mate-wellness.vercel.app/)
-#### Youtube Link : [MindMate Youtube Explanation](https://www.youtube.com/watch?v=fUD5HcZhtQI)
+<p align="center">
+An Agentic AI-powered mental wellness companion built using IBM watsonx Orchestrate, IBM Langflow, and IBM Granite Models.
+</p>
 
-#### Our project MindMate got **1st Position** 😀 in it 👇️
-#### Devfolio Link : [MindMate Hackathon Project Link](https://devfolio.co/projects/mind-mate-a-mental-health-chat-assistant-1b96)
+---
 
+# 📌 Overview
 
-Mindmate is a mental health **AI** powered chat assistant that guides and helps you to improve your mental health.
-Mindmate website provides a user-friendly UI to learn about mental health.
+Mental health challenges such as stress, anxiety, depression, and suicidal thoughts are increasing globally. Many individuals avoid seeking help due to stigma, lack of awareness, or limited access to timely support.
 
-## Features
+The **AI-Powered Mental Health Awareness & Suicide Prevention Agent** is an intelligent and empathetic AI system designed to provide:
 
-- AI chat assistant to take guidance about mental health.
-- Analyse your mental health over a period of time.
-- Get an Indication about your mental health condition with a graphical visualization.
-- Editor's compiled articles to read and educate about mental health problems.
-- Get emails from time to time with suggestions to improve your mental health.
+- Mental health awareness
+- Emotional support
+- Early distress detection
+- Personalized coping strategies
+- Preventive mental wellness guidance
+- Human support connection
 
+Unlike traditional chatbots, this solution uses a **Multi-Agent AI Architecture** where specialized AI agents collaborate to understand user needs and provide safe, personalized assistance.
 
+---
 
-## Tech
+# 🎯 Objectives
 
-#### System Design
-MindMate application runs on 4 server
-- Frontend
-- Backend
-- WebSocket Server
-- Email Server
-![des](https://github.com/algovengers/MindMate/assets/126336384/bc6c71c9-017f-49c9-9770-ee10164fe88b)
+The system aims to:
 
-#### Tech stack
-- Frontend
-  - React JS
-  - Tailwind
-- Backend
-  - Node Js
-  - Express Js
-  - Gemini (Gen AI)
-  - Web Sockets
-  - Node Mailer
-- Tools
-  - Vercel
-  - Render
-  - Mongo DB
-  - Firebase
- 
-## How to Setup Locally?
-### Firebase Setup
-  1. Setup a new Firebase project
-  2. Add a Web App
-  3. Go to Authentication -> Sign-in Method
-  4. Enable Email/Password, Gmail as Provider
-  5. Go to the Project Settings of Web App and get your ```firebaseConfig``` object
-  6. Create ```.env``` in Frontend folder and add ```firebaseConfig``` as per ```.env.sample``` file
-  7. In the service accounts section, Generate ```new private key``` (json object).
-  6. Create ```.env``` in Backend folder and add ```new private key``` as per ```.env.sample``` file
-  8. Fill rest ```.env``` as per ```.env.sample``` files
-### Gemini Setup
-  - Get your Gemini (by Google) ```API_KEY``` from (https://ai.google.dev) and put in Backend ```.env``` as per ```.env.sample```
-### MongoDB Setup
-  - Create a MongoDB Atlas (https://www.mongodb.com) account and get your ```URI``` and put in Backend ```.env``` as per ```.env.sample```
-### Create Connection amongst Servers
-  - Put Url for Websocketserver in Backend .env (ex- ```WEBSOCKET_SERVER=ws://localhost:8802```)
-  - Put Url for Backend and Websocketserver in Frontend .env (ex- ```REACT_APP_API_LINK=http://localhost:8800``` and ```REACT_APP_WS_LINK=ws://localhost:8802```)
-### Scripts to Install and Run
-  1. Need to have ```Node.js``` installed
-  2. Go to the Backend, Frontend, Websockerserver folder seperately and run for each ```npm install```
-  3. Run Backend by, ```npm run dev``` or ```npm start```
-  4. Run Frontend by, ```npm start```
-  5. Run Websocketserver by, ```node index.js```
-  
-    
-## Website Preview
+✅ Promote mental health awareness  
+✅ Detect early emotional distress signals  
+✅ Provide empathetic AI conversations  
+✅ Suggest mindfulness and coping strategies  
+✅ Identify potential risk patterns  
+✅ Connect users with professional support when required  
 
-#### HomePage 
-![83dae728-5f7f-48c7-b2f4-0dccaacfec55](https://github.com/algovengers/MindMate/assets/126336384/c7810ff6-73e2-4b17-bbd3-1f5c3761febf)
-#### Login
-![5e8cb463-c116-4eff-bc96-7a52eb0a1a72](https://github.com/algovengers/MindMate/assets/126336384/e3413eee-e202-4462-b0e1-2b9243924944)
-#### Analysis
-![a6145724-1519-4073-9b43-17f308494b68](https://github.com/algovengers/MindMate/assets/126336384/c92c881f-7c9d-453b-8121-706f6c926ec4)
-![cbdb3501-5a2c-4c2e-ae05-bf25973aa334](https://github.com/algovengers/MindMate/assets/126336384/92cd5ece-79e3-4245-b91e-4d87defaa397)
-#### AI Chat
-![1538b7b1-41b3-4734-b74b-0092750f47df](https://github.com/algovengers/MindMate/assets/126336384/a2653f47-045b-41ce-951e-da36286240fc)
+---
+
+# 🏗️ System Architecture
 
 
+```
+                 User
+                  |
+                  |
+        Mental Health AI Assistant
+                  |
+        -------------------------
+        |          |            |
+        |          |            |
+ Knowledge    Risk Detection   Support
+  Agent          Agent          Agent
+        |          |            |
+        -------------------------
+                  |
+        IBM watsonx Orchestrate
+                  |
+        IBM Granite Foundation Models
+                  |
+              RAG Pipeline
+                  |
+          Mental Health Knowledge Base
 
+```
+
+---
+
+# 🤖 Multi-Agent AI System
+
+## 1. Mental Health Knowledge Agent
+
+Responsibilities:
+
+- Retrieves trusted mental health information
+- Provides awareness resources
+- Answers wellness-related queries
+
+
+---
+
+## 2. Early Detection Agent
+
+Responsibilities:
+
+- Analyzes conversations and journal entries
+- Detects stress and emotional distress
+- Identifies potential risk indicators
+
+
+---
+
+## 3. Empathetic Support Agent
+
+Responsibilities:
+
+- Provides supportive conversations
+- Suggests mindfulness activities
+- Recommends coping techniques
+
+
+---
+
+## 4. Crisis & Advisory Agent
+
+Responsibilities:
+
+- Handles high-risk situations
+- Suggests professional help
+- Provides crisis support resources
+
+
+---
+
+# 🧠 AI Technologies
+
+## Agentic AI
+
+Enables multiple AI agents to:
+
+- Collaborate
+- Delegate tasks
+- Share context
+- Make intelligent decisions
+
+
+## Retrieval-Augmented Generation (RAG)
+
+The system retrieves information from trusted mental health resources before generating responses.
+
+Benefits:
+
+- Improved accuracy
+- Reduced misinformation
+- Reliable recommendations
+
+
+## IBM Granite Models
+
+Used for:
+
+- Natural language understanding
+- Reasoning
+- Summarization
+- Emotional analysis
+- Personalized responses
+
+
+## IBM watsonx Orchestrate
+
+Used for:
+
+- Multi-agent coordination
+- Workflow automation
+- Agent communication
+
+
+---
+
+# ✨ Key Features
+
+## 💬 AI Mental Health Companion
+
+- Natural conversations
+- Emotional support
+- Personalized guidance
+
+
+## 📖 Mental Health Knowledge Assistant
+
+Provides:
+
+- Mental wellness education
+- Self-care techniques
+- Mindfulness resources
+
+
+## 📝 Mood & Journal Analysis
+
+Users can:
+
+- Record feelings
+- Track moods
+- Monitor emotional patterns
+
+
+## 🚨 Early Risk Detection
+
+Identifies:
+
+- Stress patterns
+- Negative emotional changes
+- Possible risk signals
+
+
+## 📊 Wellness Dashboard
+
+Displays:
+
+- Mood trends
+- Stress levels
+- Mental wellness progress
+- Personalized recommendations
+
+
+## 🌎 Multilingual Support
+
+Enables accessible mental health support across diverse communities.
+
+---
+
+# 🛠️ Technology Stack
+
+## AI & Cloud
+
+- IBM watsonx Orchestrate
+- IBM watsonx.ai
+- IBM Granite Models
+- IBM Langflow
+- RAG Pipeline
+
+
+## Frontend
+
+- React.js
+- Tailwind CSS
+- Chart.js
+
+
+## Backend
+
+- Node.js
+- Express.js
+
+
+## Database
+
+- MongoDB
+- Vector Database
+
+
+## Programming
+
+- JavaScript
+- Python
+
+
+---
+
+# 📂 Project Structure
+
+```
+AI-Mental-Health-Agent
+
+│
+├── frontend
+│   └── React Dashboard
+│
+├── backend
+│   ├── APIs
+│   ├── Authentication
+│   └── Database
+│
+├── ai-service
+│   ├── Langflow Pipeline
+│   ├── RAG System
+│   └── AI Agents
+│
+├── knowledge-base
+│   └── Mental Health Resources
+│
+└── README.md
+
+```
+
+---
+
+# 🔮 Future Enhancements
+
+## Wearable Integration
+
+Integration with smart devices to analyze:
+
+- Sleep patterns
+- Heart rate
+- Activity levels
+- Stress indicators
+
+
+## Voice-Based AI Assistant
+
+Users can interact naturally through voice conversations.
+
+
+## Advanced Emotion Recognition
+
+Analyze:
+
+- Voice patterns
+- Facial expressions
+- Conversation behaviour
+
+
+## Professional Healthcare Integration
+
+Connect users with:
+
+- Counselors
+- Therapists
+- Crisis support services
+
+
+---
+
+# 🌟 Why This Solution Is Different
+
+✔ Multi-Agent AI Architecture  
+✔ IBM Granite Powered Intelligence  
+✔ RAG-Based Reliable Responses  
+✔ Personalized Mental Wellness Support  
+✔ Early Risk Detection  
+✔ Human Support Integration  
+✔ Enterprise Ready Architecture  
+
+
+---
+
+# 🎯 Impact
+
+This solution helps create a proactive mental healthcare ecosystem by:
+
+- Improving mental health awareness
+- Reducing barriers to support
+- Encouraging early intervention
+- Providing accessible emotional assistance
+
+
+---
+
+# ⚠️ Disclaimer
+
+This AI assistant is designed for awareness, education, and emotional support purposes only.
+
+It does not replace professional medical advice, diagnosis, or emergency healthcare services.
+
+---
+
+# 👥 Built With
+
+IBM watsonx Orchestrate  
+IBM Langflow  
+IBM Granite Models  
